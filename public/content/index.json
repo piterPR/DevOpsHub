@@ -1,0 +1,22 @@
+[
+  {
+    "id": "commands",
+    "title": "Commands",
+    "file": "/content/commands.md"
+  },
+  {
+    "id": "theory",
+    "title": "Theory",
+    "file": "/content/theory.md"
+  },
+  {
+    "id": "runbooks",
+    "title": "Runbook",
+    "file": "/content/runbook.md"
+  },
+  {
+    "id": "tooling",
+    "title": "Tooling",
+    "file": "/content/tooling.md"
+  }
+]

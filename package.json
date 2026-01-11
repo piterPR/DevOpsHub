@@ -1,0 +1,11 @@
+{
+  "name": "devops-terminal-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static DevOps landing page with markdown-driven tabs.",
+  "scripts": {
+    "dev": "python3 -m http.server 8080 --directory public",
+    "build": "rm -rf dist && mkdir dist && cp -R public/* dist/",
+    "preview": "python3 -m http.server 8080 --directory dist"
+  }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DevOps Hub</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <div class="scanlines"></div>
+
+    <header class="hero">
+      <div class="topline">EVOP Piotr Storek</div>
+      <div class="hero-left">
+        <span class="badge">/devops-hub</span>
+        <h1>DevOps Hub</h1>
+        <p>
+          DevOps Command & Best Practices Handbook — a curated collection of practical commands, troubleshooting notes, automation snippets, and proven best practices for day-to-day DevOps work. Built as a fast reference for real-world operations across Linux, CI/CD, cloud, containers, monitoring, and infrastructure-as-code.
+        </p>
+        <div class="hero-actions">
+          <a class="ghost" href="#tabs">Browse the library</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="terminal">
+          <div class="terminal-top">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">session: EVOP Piotr Storek</span>
+          </div>
+          <pre class="terminal-body"><code>$ kubectl get pods -n platform
+NAME                              READY   STATUS    AGE
+api-gateway-9d6db8b4f-jx7l8        2/2     Running   3d
+infra-observer-6b9c8bf559-l9p7s    1/1     Running   12h
+
+$ terraform plan
+Plan: 2 to add, 1 to change, 0 to destroy
+
+$ ansible-playbook harden.yml
+PLAY RECAP *******************************************
+platform-node-1 : ok=18 changed=4 unreachable=0 failed=0
+</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panel" id="tabs">
+      <div class="panel-header">
+        <div>
+          <h2>Knowledge Tabs</h2>
+          <p>Select a topic to view markdown with commands and theory.</p>
+        </div>
+        <div class="panel-meta">
+          <span id="pageCount">0 pages</span>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="Tabs"></nav>
+      <section class="content">
+        <article id="markdown" class="markdown"></article>
+      </section>
+    </main>
+
+    <section class="cta">
+      <div>
+        <h2>Ready for a demo?</h2>
+        <p>
+          Tailor this landing to a recruiter profile or client. Markdown content
+          means fast updates without a backend.
+        </p>
+      </div>
+      <a class="primary" href="mailto:hello@example.com">Book a call</a>
+    </section>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
